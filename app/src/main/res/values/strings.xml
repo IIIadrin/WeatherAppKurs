@@ -1,3 +1,44 @@
 <resources>
-    <string name="app_name">WeatherApp</string>
+    <string name="app_name">Погода</string>
+
+    <string name="title_cities">Погода</string>
+    <string name="subtitle_cities">Ваши города</string>
+    <string name="empty_cities">Добавьте первый город, чтобы увидеть погоду</string>
+    <string name="error_loading_weather">Не удалось загрузить погоду</string>
+
+    <string name="search_title">Поиск города</string>
+    <string name="search_subtitle">Найдите и добавьте город</string>
+    <string name="search_hint">Введите название города</string>
+    <string name="search_empty">Начните вводить название города</string>
+    <string name="search_loading">Загрузка</string>
+    <string name="search_error">Не удалось выполнить поиск</string>
+    <string name="search_no_results">Ничего не найдено</string>
+    <string name="cancel_action">Отмена</string>
+    <string name="back_action">Назад</string>
+
+    <string name="add_city_action">Нажмите, чтобы добавить город</string>
+    <string name="clear_cities">Очистить все</string>
+    <string name="delete_city">Удалить</string>
+
+    <string name="city_country_value">Страна: %1$s</string>
+    <string name="coordinates_value">Координаты: %.2f, %.2f</string>
+
+    <string name="temperature_value">%1$d°</string>
+    <string name="temperature_range">Макс: %1$d°  Мин: %2$d°</string>
+    <string name="humidity_value">Влажность: %1$d%%</string>
+    <string name="wind_value">Ветер: %1$d км/ч</string>
+    <string name="wind_short_value">%1$d км/ч</string>
+
+    <string name="hourly_forecast_title">Почасовой прогноз</string>
+    <string name="weekly_forecast_title">Прогноз на неделю</string>
+    <string name="error_loading_details">Не удалось загрузить подробный прогноз</string>
+
+    <string name="weather_clear">Ясно</string>
+    <string name="weather_partly_cloudy">Переменная облачность</string>
+    <string name="weather_fog">Туман</string>
+    <string name="weather_drizzle">Морось</string>
+    <string name="weather_rain">Дождь</string>
+    <string name="weather_snow">Снег</string>
+    <string name="weather_thunderstorm">Гроза</string>
+    <string name="weather_unknown">Неизвестно</string>
 </resources>
